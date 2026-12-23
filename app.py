@@ -75,9 +75,9 @@ if source is not None:
         score = float(predict(model, [image], size)[0])
         st.image(image, width=384)
         if score >= threshold:
-            st.error(f"**CRACKED** (crack probability {score:.1%})")
+            st.error(f"**CRACKED** (crack score {score:.1%}, threshold {threshold:.0%})")
         else:
-            st.success(f"**NON-CRACKED** (crack probability {score:.1%})")
+            st.success(f"**NON-CRACKED** (crack score {score:.1%}, below the {threshold:.0%} threshold)")
         st.progress(min(max(score, 0.0), 1.0))
     else:
         if min(image.size) < tile // 2:

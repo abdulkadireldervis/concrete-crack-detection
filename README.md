@@ -22,7 +22,20 @@ The notebook downloads it from a Kaggle mirror.
   activation, dropout, augmentation
 * Model and threshold selected on validation; reported on the test set
 
-Results: see [`reports/results.md`](reports/results.md).
+## Results (test set, photos never seen in training)
+
+| model | accuracy | precision | recall | f1 | roc_auc | pr_auc | params |
+|---|---|---|---|---|---|---|---|
+| ANN | 0.154 | 0.154 | 1.000 | 0.266 | 0.500 | 0.154 | 3,162,497 |
+| Basic CNN | 0.746 | 0.274 | 0.394 | 0.323 | 0.691 | 0.290 | 1,072,289 |
+| Deep CNN | 0.903 | 0.695 | 0.658 | 0.676 | 0.893 | 0.746 | 980,961 |
+| MobileNetV2 | 0.930 | 0.828 | 0.686 | 0.751 | 0.901 | 0.808 | 2,259,265 |
+
+**MobileNetV2** was selected on validation PR-AUC (0.810). It finds 68.6% of cracked patches and
+82.8% of its crack alarms are correct. Always answering "non-cracked" would reach about 85% accuracy
+but find no cracks. The ANN did not learn: ROC-AUC 0.5, the same output level for every image.
+
+More: [`reports/`](reports/).
 
 ## Files
 | File | Content |
