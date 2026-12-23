@@ -1,0 +1,12 @@
+keras>=3.8
+numpy
+pandas
+matplotlib
+pillow
+scikit-learn
+joblib
+kagglehub
+streamlit
+notebook
+ipykernel
+# Install PyTorch separately (GPU build), see KILAVUZ.md
