@@ -1,9 +1,8 @@
 # Concrete Crack Detection with Deep Learning
 
 Final project of the Deep Learning course, Epsilon AI.
-Main Epsilon AI repository: <ADD LINK>
 
-**Live app:** https://concrete-crack-detection-hzvbjhnappppq3pnukcuct2a.streamlit.app/  |  **Video:** <ADD LINK>
+**Live app:** https://concrete-crack-detection-hzvbjhnappppq3pnukcuct2a.streamlit.app/
 
 ## Problem
 Visual inspection of concrete is slow and subjective. This project classifies a photo patch of
